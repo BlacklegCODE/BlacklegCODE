@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="420" viewBox="0 0 490 420" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">
+<defs><style>.ln { opacity: 0; animation: ln .5s ease-out forwards; } @keyframes ln { from { opacity: 0; transform: translateX(-10px); } to { opacity: 1; transform: none; } }</style>
+<linearGradient id="infoSheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="infoGlow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#39d353" stop-opacity="0.07"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient>
+<filter id="barGlow" x="-5%" y="-120%" width="110%" height="340%"><feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#39d353" flood-opacity="0.30"/></filter>
+<radialGradient id="vig" cx="0.5" cy="0.42" r="0.78"><stop offset="0.55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity="0.20"/></radialGradient>
+<linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39d353"/><stop offset="0.5" stop-color="#58d5e8"/><stop offset="1" stop-color="#bc8cff"/></linearGradient>
+<linearGradient id="cardSheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="cardClip"><rect x="0.5" y="0.5" width="489" height="419" rx="10"/></clipPath></defs>
+<rect x="0.5" y="0.5" width="489" height="419" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 32 V10.5 a10 10 0 0 1 10 -10 H479.5 a10 10 0 0 1 10 10 V32 Z" fill="#161b22"/>
+<line x1="0.5" y1="32" x2="489.5" y2="32" stroke="#30363d"/>
+<circle cx="18" cy="16" r="5.5" fill="#ff5f56"/><circle cx="36" cy="16" r="5.5" fill="#ffbd2e"/><circle cx="54" cy="16" r="5.5" fill="#27c93f"/>
+<text x="245.0" y="20.5" fill="#8b949e" font-size="12" text-anchor="middle">harsh@github: ~</text>
+<ellipse cx="120" cy="86" rx="150" ry="52" fill="url(#infoGlow)"/>
+<g class="ln" style="animation-delay:0.50s"><text x="24" y="60" font-size="13" fill="#c9d1d9"><tspan fill="#39d353">$</tspan> neofetch</text></g>
+<g class="ln" style="animation-delay:0.59s"><text x="24" y="88" font-size="15" font-weight="700"><tspan fill="#39d353">harsh</tspan><tspan fill="#c9d1d9">@</tspan><tspan fill="#58d5e8">github</tspan></text><text x="24" y="102" font-size="13" fill="#8b949e">------------</text></g>
+<line x1="24" y1="129" x2="466" y2="129" stroke="#ffffff" stroke-opacity="0.045"/>
+<line x1="24" y1="149" x2="466" y2="149" stroke="#ffffff" stroke-opacity="0.045"/>
+<line x1="24" y1="169" x2="466" y2="169" stroke="#ffffff" stroke-opacity="0.045"/>
+<line x1="24" y1="189" x2="466" y2="189" stroke="#ffffff" stroke-opacity="0.045"/>
+<line x1="24" y1="209" x2="466" y2="209" stroke="#ffffff" stroke-opacity="0.045"/>
+<line x1="24" y1="229" x2="466" y2="229" stroke="#ffffff" stroke-opacity="0.045"/>
+<line x1="24" y1="249" x2="466" y2="249" stroke="#ffffff" stroke-opacity="0.045"/>
+<line x1="24" y1="269" x2="466" y2="269" stroke="#ffffff" stroke-opacity="0.045"/>
+<line x1="24" y1="289" x2="466" y2="289" stroke="#ffffff" stroke-opacity="0.045"/>
+<line x1="24" y1="309" x2="466" y2="309" stroke="#ffffff" stroke-opacity="0.045"/>
+<g class="ln" style="animation-delay:0.68s"><text x="24" y="124" font-size="13"><tspan fill="#39d353" font-weight="700">Role</tspan><tspan x="116" fill="#c9d1d9">MCA Student @ MCOE, Pune</tspan></text></g>
+<g class="ln" style="animation-delay:0.77s"><text x="24" y="144" font-size="13"><tspan fill="#58d5e8" font-weight="700">Now</tspan><tspan x="116" fill="#c9d1d9">Building toward Data Engineering</tspan></text></g>
+<g class="ln" style="animation-delay:0.86s"><text x="24" y="164" font-size="13"><tspan fill="#bc8cff" font-weight="700">Intern</tspan><tspan x="116" fill="#c9d1d9">Infosys · ClimateScope analytics</tspan></text></g>
+<g class="ln" style="animation-delay:0.95s"><text x="24" y="184" font-size="13"><tspan fill="#ffa657" font-weight="700">Langs</tspan><tspan x="116" fill="#c9d1d9">Python · C · Java</tspan></text></g>
+<g class="ln" style="animation-delay:1.04s"><text x="24" y="204" font-size="13"><tspan fill="#ff7b9c" font-weight="700">Data</tspan><tspan x="116" fill="#c9d1d9">Pandas · Power BI · Jupyter</tspan></text></g>
+<g class="ln" style="animation-delay:1.13s"><text x="24" y="224" font-size="13"><tspan fill="#39d353" font-weight="700">Database</tspan><tspan x="116" fill="#c9d1d9">PostgreSQL · SQL</tspan></text></g>
+<g class="ln" style="animation-delay:1.22s"><text x="24" y="244" font-size="13"><tspan fill="#58d5e8" font-weight="700">Education</tspan><tspan x="116" fill="#c9d1d9">BSc CS · MCA (SPPU)</tspan></text></g>
+<g class="ln" style="animation-delay:1.31s"><text x="24" y="264" font-size="13"><tspan fill="#bc8cff" font-weight="700">Path</tspan><tspan x="116" fill="#c9d1d9">Analyst → Analytics Eng → DE</tspan></text></g>
+<g class="ln" style="animation-delay:1.40s"><text x="24" y="284" font-size="13"><tspan fill="#ffa657" font-weight="700">Repos</tspan><tspan x="116" fill="#c9d1d9">88 public · 6 stars</tspan></text></g>
+<g class="ln" style="animation-delay:1.49s"><text x="24" y="304" font-size="13"><tspan fill="#ff7b9c" font-weight="700">Followers</tspan><tspan x="116" fill="#c9d1d9">4 followers · 1 following</tspan></text></g>
+<g class="ln" style="animation-delay:1.58s"><text x="24" y="324" font-size="13"><tspan fill="#39d353" font-weight="700">Streak</tspan><tspan x="116" fill="#c9d1d9">2d current · 12d best</tspan></text></g>
+<clipPath id="barClip"><rect x="24" y="348" width="0" height="8" rx="4"><animate attributeName="width" from="0" to="442" begin="1.6s" dur="1.2s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect></clipPath><rect x="24" y="348" width="442" height="8" rx="4" fill="#30363d"/><g clip-path="url(#barClip)" filter="url(#barGlow)"><rect x="24.0" y="348" width="174.5" height="8" fill="#3572A5"/><rect x="198.5" y="348" width="110.5" height="8" fill="#555555"/><rect x="309.0" y="348" width="87.2" height="8" fill="#b07219"/><rect x="396.2" y="348" width="29.1" height="8" fill="#DA5B0B"/><rect x="425.3" y="348" width="11.6" height="8" fill="#e34c26"/><rect x="436.9" y="348" width="11.6" height="8" fill="#8b949e"/></g><g class="ln" style="animation-delay:1.94s"><circle cx="28" cy="372" r="4" fill="#3572A5"/><text x="37" y="376" font-size="11" fill="#8b949e">Python 39.5%</text><circle cx="137.2" cy="372" r="4" fill="#555555"/><text x="146.2" y="376" font-size="11" fill="#8b949e">C 25.0%</text><circle cx="213.39999999999998" cy="372" r="4" fill="#b07219"/><text x="222.39999999999998" y="376" font-size="11" fill="#8b949e">Java 19.7%</text><circle cx="309.4" cy="372" r="4" fill="#DA5B0B"/><text x="318.4" y="376" font-size="11" fill="#8b949e">Jupyter Notebook 6.6%</text><circle cx="28" cy="389" r="4" fill="#e34c26"/><text x="37" y="393" font-size="11" fill="#8b949e">HTML 2.6%</text><circle cx="117.4" cy="389" r="4" fill="#8b949e"/><text x="126.4" y="393" font-size="11" fill="#8b949e">PHP 2.6%</text></g>
+<clipPath id="infoClip"><rect x="0.5" y="0.5" width="489" height="419" rx="10"/></clipPath><g clip-path="url(#infoClip)"><g transform="rotate(18 245 210)"><rect x="-240" y="-60" width="120" height="540" fill="url(#infoSheen)"><animate attributeName="x" values="-240;640;640" keyTimes="0;0.26;1" dur="9s" repeatCount="indefinite"/></rect></g></g>
+<g clip-path="url(#cardClip)"><rect x="0" y="32" width="490" height="2" fill="url(#accentBar)" opacity="0.55"/><rect x="0" y="0" width="490" height="70" fill="url(#cardSheen)"/><rect x="0" y="0" width="490" height="420" fill="url(#vig)"/></g>
+<rect x="1" y="1" width="488" height="418" rx="9" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+</svg>
