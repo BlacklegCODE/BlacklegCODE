@@ -1,0 +1,45 @@
+{
+  "name": "Harsh Raundal",
+  "username": "BlacklegCODE",
+  "public_repos": 88,
+  "followers": 4,
+  "following": 1,
+  "stars": 6,
+  "languages": {
+    "Python": 30,
+    "C": 19,
+    "Java": 15,
+    "Jupyter Notebook": 5,
+    "HTML": 2,
+    "PHP": 2,
+    "C++": 1,
+    "JavaScript": 1,
+    "R": 1
+  },
+  "lang_repos": [
+    [
+      "Python",
+      30
+    ],
+    [
+      "C",
+      19
+    ],
+    [
+      "Java",
+      15
+    ],
+    [
+      "Jupyter Notebook",
+      5
+    ],
+    [
+      "HTML",
+      2
+    ],
+    [
+      "PHP",
+      2
+    ]
+  ]
+}
