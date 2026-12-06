@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="310" viewBox="0 0 430 310">
+<rect width="430" height="310" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="20" y="28" fill="#39d353" font-family="monospace" font-size="13">$ tech --orbit</text>
+<circle cx="215" cy="157" r="94" fill="#101d2a" stroke="#58d5e8" stroke-opacity=".5"/>
+<g fill="none" stroke="#58d5e8" stroke-opacity=".45"><ellipse cx="215" cy="157" rx="150" ry="48"/><ellipse cx="215" cy="157" rx="120" ry="80" transform="rotate(-35 215 157)"/><ellipse cx="215" cy="157" rx="120" ry="80" transform="rotate(35 215 157)"/></g>
+<g font-family="monospace" font-size="12" text-anchor="middle" fill="#c9d1d9">
+<text x="215" y="151" font-size="17" fill="#39d353">STACK</text><text x="215" y="171" font-size="10" fill="#8b949e">25 TECHNOLOGIES</text>
+<text x="78" y="108" fill="#58d5e8">JAVA</text><text x="346" y="110" fill="#bc8cff">PYTHON</text>
+<text x="77" y="220" fill="#bc8cff">REACT</text><text x="347" y="220" fill="#58d5e8">SQL</text>
+<text x="215" y="54" fill="#39d353">SPRING BOOT</text><text x="215" y="264" fill="#58d5e8">FASTAPI</text>
+</g>
+<g fill="#39d353"><circle cx="110" cy="83" r="4"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle><circle cx="321" cy="82" r="4"/><circle cx="111" cy="231" r="4"/><circle cx="320" cy="230" r="4"/></g>
+<text x="215" y="291" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="10">JAVA · C/C++ · PYTHON · WEB · DATABASES · AI/ML</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="300" viewBox="0 0 490 300">
+<rect width="490" height="300" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="22" y="30" fill="#39d353" font-family="monospace" font-size="13">blackleg@github ~ $ neofetch</text>
+<g font-family="monospace">
+<text x="22" y="76" fill="#58d5e8" font-size="12">OS</text><text x="145" y="76" fill="#c9d1d9" font-size="12">Student Developer / Linux curious</text>
+<text x="22" y="101" fill="#58d5e8" font-size="12">NAME</text><text x="145" y="101" fill="#c9d1d9" font-size="12">Harsh Raundal</text>
+<text x="22" y="126" fill="#58d5e8" font-size="12">ROLE</text><text x="145" y="126" fill="#c9d1d9" font-size="12">MCA Student · Java Developer</text>
+<text x="22" y="151" fill="#58d5e8" font-size="12">FOCUS</text><text x="145" y="151" fill="#c9d1d9" font-size="12">Backend Development · AI</text>
+<text x="22" y="176" fill="#58d5e8" font-size="12">LOCATION</text><text x="145" y="176" fill="#c9d1d9" font-size="12">Pune, India</text>
+<text x="22" y="201" fill="#58d5e8" font-size="12">LANGUAGES</text><text x="145" y="201" fill="#c9d1d9" font-size="12">Java · C · C++ · Python · SQL</text>
+<text x="22" y="226" fill="#58d5e8" font-size="12">WEB</text><text x="145" y="226" fill="#c9d1d9" font-size="12">HTML · CSS · JavaScript · React</text>
+<text x="22" y="251" fill="#58d5e8" font-size="12">TOOLS</text><text x="145" y="251" fill="#c9d1d9" font-size="12">Git · GitHub · VS Code · Linux</text>
+</g>
+<rect x="22" y="270" width="446" height="1" fill="#30363d"/>
+<text x="22" y="288" fill="#39d353" font-family="monospace" font-size="10">STATUS: LEARNING / BUILDING / CONTRIBUTING</text>
+</svg>

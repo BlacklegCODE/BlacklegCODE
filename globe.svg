@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="310" viewBox="0 0 430 310">
+<defs><radialGradient id="earth"><stop stop-color="#123b49"/><stop offset=".75" stop-color="#0b202e"/><stop offset="1" stop-color="#07111d"/></radialGradient></defs>
+<rect width="430" height="310" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="20" y="28" fill="#39d353" font-family="monospace" font-size="13">$ ./global-view.sh</text>
+<circle cx="215" cy="157" r="105" fill="url(#earth)" stroke="#58d5e8" stroke-opacity=".65"/>
+<g fill="none" stroke="#58d5e8" stroke-opacity=".55">
+<ellipse cx="215" cy="157" rx="105" ry="35"/><ellipse cx="215" cy="157" rx="105" ry="70"/>
+<ellipse cx="215" cy="157" rx="45" ry="105"/><ellipse cx="215" cy="157" rx="80" ry="105"/>
+<path d="M110 157h210M215 52v210"/>
+</g>
+<g fill="none" stroke="#39d353" stroke-width="1.5" opacity=".85">
+<path d="M130 105 Q215 10 300 105"><animate attributeName="stroke-dasharray" values="0 260;260 0" dur="4s" repeatCount="indefinite"/></path>
+<path d="M135 205 Q215 270 295 205" stroke="#bc8cff"/>
+</g>
+<g fill="#39d353"><circle cx="166" cy="118" r="4"/><circle cx="255" cy="178" r="4"/><circle cx="224" cy="93" r="4"/></g>
+<circle cx="215" cy="157" r="116" fill="none" stroke="#bc8cff" stroke-opacity=".35" stroke-dasharray="4 8"><animateTransform attributeName="transform" type="rotate" from="0 215 157" to="360 215 157" dur="24s" repeatCount="indefinite"/></circle>
+<text x="215" y="286" text-anchor="middle" fill="#8b949e" font-family="monospace" font-size="11">GLOBAL DATA · WEATHER · CLIMATE · VISUALIZATION</text>
+</svg>
